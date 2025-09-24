@@ -1,0 +1,12 @@
+{
+  "name": "pep-sanctions-name-check",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fuzzy-match a customer name (and date of birth) against a sanctions or PEP list you supply, with aliases and a score per hit.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
